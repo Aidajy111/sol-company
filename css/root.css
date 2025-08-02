@@ -1,0 +1,56 @@
+/* root.css */
+:root {
+	--blue-accent-color: #205085;
+	--blue-bright-color: #2792d0;
+	--bg-color: #f6fbfd;
+	--text-color: #474747;
+}
+@font-face {
+	font-family: 'Montserrat';
+	src: url('../fonts/Montserrat/static/Montserrat-Regular.ttf')
+		format('truetype');
+	font-weight: 400;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Montserrat';
+	src: url('../fonts/Montserrat/static/Montserrat-Bold.ttf') format('truetype');
+	font-weight: 700;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Montserrat';
+	src: url('../fonts/Montserrat/static/Montserrat-Italic.ttf')
+		format('truetype');
+	font-weight: 400;
+	font-style: italic;
+}
+@font-face {
+	font-family: 'Univers55';
+	src: url('../fonts/UniversLTCYR-55Roman.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: 'UniversWeb';
+	src: url('../fonts/Univers LT CYR/Web Fonts/3bfb3f90c3c5aa503027bec4f0e1afa6.woff2')
+			format('woff2'),
+		url('../fonts/Univers LT CYR/Web Fonts/3bfb3f90c3c5aa503027bec4f0e1afa6.woff')
+			format('woff');
+}
+@font-face {
+	font-family: 'UniSans';
+	src: url('../fonts/Uni-Sans/UniSans-Trial-Regular.otf') format('opentype');
+	font-weight: 400;
+}
+
+@font-face {
+	font-family: 'UniSans';
+	src: url('../fonts/Uni-Sans/UniSans-Trial-Bold.otf') format('opentype');
+	font-weight: 700;
+}
+@font-face {
+	font-family: 'AlienSolid';
+	src: url('../fonts/vFKAlienSolid.ttf') format('truetype');
+}
