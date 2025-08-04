@@ -1516,6 +1516,11 @@ section {
 	bottom: 0;
 	right: 0;
 }
+@media (max-width: 1280px) {
+	.header-classic__top {
+		padding-right: 0;
+	}
+}
 @media (max-width: 1250px) {
 	.container {
 		padding: 0 25px;
